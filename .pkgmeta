@@ -1,0 +1,10 @@
+package-as: MatchViewerLog_TSMPetvalues
+
+move-folders:
+
+ignore:
+  - .github
+  - .gitignore
+  - .gitattributes
+  - README
+  - README.md
